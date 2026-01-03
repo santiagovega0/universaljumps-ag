@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0f172a;
+  --sidebar: #1e293b;
+  --header: #0f172a;
+  --text-dark: #1e293b;
+  --accent: #38bdf8;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --danger: #ef4444;
+  --grass-green: #22c55e;
+}
+
+body {
+  background: var(--bg);
+  color: #f1f5f9;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Scrollbars personalizadas como en tu app original */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 3px;
+}
